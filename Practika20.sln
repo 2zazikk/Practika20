@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "20", "20", "{D58B5E43-4C55-ADEE-B2F0-032561D1FE68}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pr19", "20\pr19.csproj", "{9FC792CF-DF24-7ED2-EC39-BA2A1A3670D5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9FC792CF-DF24-7ED2-EC39-BA2A1A3670D5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FC792CF-DF24-7ED2-EC39-BA2A1A3670D5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FC792CF-DF24-7ED2-EC39-BA2A1A3670D5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FC792CF-DF24-7ED2-EC39-BA2A1A3670D5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9FC792CF-DF24-7ED2-EC39-BA2A1A3670D5} = {D58B5E43-4C55-ADEE-B2F0-032561D1FE68}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A468451C-AB60-44AB-916D-1F32129213C9}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,64 @@
+@model List<pr19.Models.StudyTaskViewModel>
+
+<h2>@ViewBag.Title</h2>
+
+@if (TempData["Message"] != null)
+{
+    <p>
+        @TempData["Message"]
+    </p>
+}
+
+<form method="post" action="/Study/Add">
+
+    <div>
+        <label>Тема:</label>
+        <input type="text" name="Subject" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Срок сдачи:</label>
+        <input type="date" name="Deadline" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Приоритет:</label>
+        <input type="number" name="Priority" />
+    </div>
+
+    <br />
+
+    <button type="submit">
+        Добавить
+    </button>
+
+</form>
+
+<hr />
+
+<table border="1" cellpadding="10">
+
+    <tr>
+        <th>Тема</th>
+        <th>Срок сдачи</th>
+        <th>Приоритет</th>
+    </tr>
+
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.Subject</td>
+
+        <td>
+            @item.Deadline.ToShortDateString()
+        </td>
+
+        <td>@item.Priority</td>
+    </tr>
+}
+
+</table>
